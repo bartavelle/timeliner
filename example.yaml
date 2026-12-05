@@ -1,0 +1,44 @@
+title: Timeline
+
+# Either a fixed number of items per row...
+#   per_row: 4
+# ...or a pattern of row sizes, repeated as needed (shorter rows are centered).
+rows: [4, 3]
+
+# Everything under `style` is optional; see `defaults` in timeline.typ.
+style:
+  width: 1024
+
+items:
+  - date: 2000
+    title: First steps
+    text: &lorem Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua diam maecenas sed.
+  - date: 2001
+    title: Idea documentation
+    text: *lorem
+  - date: 2009
+    title: Qualified training
+    text: *lorem
+  - date: 2011
+    title: Team expansion
+    text: *lorem
+  - date: 2014
+    title: National publication
+    text: *lorem
+  - date: 2018
+    title: First national prize
+    text: *lorem
+  - date: 2020
+    title: Technology award
+    text: *lorem
+  - date: 2021
+    title: National reach
+    color: "#ddd0f9"
+    text: *lorem
+  - date: 2022
+    title: One million users
+    text: *lorem
+  - date: 2023
+    title: Tripled income
+    color: "#fbbde6"
+    text: *lorem
